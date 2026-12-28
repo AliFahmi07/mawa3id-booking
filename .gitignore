@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local database and uploaded files
+db.sqlite3
+mawa3id/main_app/static/uploads/
+
+# macOS
+.DS_Store
